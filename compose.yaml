@@ -1,0 +1,21 @@
+services:
+  db:
+    image: postgres:16-alpine
+    container_name: jifms-db
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:${DB_PORT:-5434}:5432"
+    environment:
+      POSTGRES_DB: ${DB_DATABASE:-jifms}
+      POSTGRES_USER: ${DB_USERNAME:-jifms}
+      POSTGRES_PASSWORD: ${DB_PASSWORD:-secret}
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${DB_USERNAME:-jifms} -d ${DB_DATABASE:-jifms}"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+volumes:
+  pgdata:
