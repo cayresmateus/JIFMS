@@ -1,0 +1,354 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-10T19:00:00Z",
+  "title": "Design System: JIFMS — Central de Operações",
+  "extensions": {
+    "colorMeta": {
+      "ifms-green": {
+        "role": "primary",
+        "displayName": "IFMS Green",
+        "canonical": "#1e7e34",
+        "tonalRamp": ["#0b2f14", "#12491f", "#166534", "#1e7e34", "#2e9c49", "#5cc276", "#a8e6b8", "#ecfdf3"]
+      },
+      "ifms-green-deep": {
+        "role": "primary",
+        "displayName": "IFMS Green Deep",
+        "canonical": "#166534",
+        "tonalRamp": ["#0a2915", "#114322", "#166534", "#1f8042", "#35a05b", "#64c485", "#ade6bf", "#ecfdf3"]
+      },
+      "ifms-green-ink": {
+        "role": "primary",
+        "displayName": "IFMS Green Ink",
+        "canonical": "#14532d",
+        "tonalRamp": ["#092414", "#103c21", "#14532d", "#1d703e", "#34925a", "#67ba87", "#b0e0c2", "#eefaf2"]
+      },
+      "ifms-tint": {
+        "role": "primary",
+        "displayName": "IFMS Tint",
+        "canonical": "#ecfdf3",
+        "tonalRamp": ["#0c2e19", "#134a28", "#1c6b3b", "#2a8f52", "#4db375", "#86d4a4", "#c3f0d4", "#ecfdf3"]
+      },
+      "ifms-tint-mid": {
+        "role": "primary",
+        "displayName": "IFMS Tint Mid",
+        "canonical": "#dcfce7",
+        "tonalRamp": ["#0c2e19", "#144d2a", "#1c6e3d", "#2a9455", "#4eb979", "#86d9a7", "#bbf7d0", "#ecfdf3"]
+      },
+      "ifms-tint-border": {
+        "role": "primary",
+        "displayName": "IFMS Tint Border",
+        "canonical": "#bbf7d0",
+        "tonalRamp": ["#0c2e19", "#144d2a", "#1d6e3d", "#2c9355", "#51b97a", "#86d9a7", "#bbf7d0", "#ecfdf3"]
+      },
+      "canvas": {
+        "role": "neutral",
+        "displayName": "Canvas",
+        "canonical": "#f8fafc",
+        "tonalRamp": ["#0f172a", "#1e293b", "#334155", "#475569", "#64748b", "#94a3b8", "#cbd5e1", "#f8fafc"]
+      },
+      "surface": {
+        "role": "neutral",
+        "displayName": "Surface",
+        "canonical": "#ffffff",
+        "tonalRamp": ["#0f172a", "#1e293b", "#334155", "#475569", "#64748b", "#94a3b8", "#e2e8f0", "#ffffff"]
+      },
+      "surface-subtle": {
+        "role": "neutral",
+        "displayName": "Surface Subtle",
+        "canonical": "#f1f5f9",
+        "tonalRamp": ["#0f172a", "#1e293b", "#334155", "#475569", "#64748b", "#94a3b8", "#cbd5e1", "#f1f5f9"]
+      },
+      "border": {
+        "role": "neutral",
+        "displayName": "Border",
+        "canonical": "#e2e8f0",
+        "tonalRamp": ["#0f172a", "#1e293b", "#334155", "#475569", "#64748b", "#94a3b8", "#cbd5e1", "#e2e8f0"]
+      },
+      "border-strong": {
+        "role": "neutral",
+        "displayName": "Border Strong",
+        "canonical": "#cbd5e1",
+        "tonalRamp": ["#0f172a", "#1e293b", "#334155", "#475569", "#64748b", "#94a3b8", "#cbd5e1", "#f1f5f9"]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "#0f172a",
+        "tonalRamp": ["#0f172a", "#1e293b", "#334155", "#475569", "#64748b", "#94a3b8", "#cbd5e1", "#f1f5f9"]
+      },
+      "ink-secondary": {
+        "role": "neutral",
+        "displayName": "Ink Secondary",
+        "canonical": "#475569",
+        "tonalRamp": ["#0f172a", "#1e293b", "#334155", "#475569", "#64748b", "#94a3b8", "#cbd5e1", "#f1f5f9"]
+      },
+      "ink-muted": {
+        "role": "neutral",
+        "displayName": "Ink Muted",
+        "canonical": "#64748b",
+        "tonalRamp": ["#0f172a", "#1e293b", "#334155", "#475569", "#64748b", "#94a3b8", "#cbd5e1", "#f1f5f9"]
+      },
+      "live-bg": {
+        "role": "secondary",
+        "displayName": "Live Emerald Surface",
+        "canonical": "#dcfce7",
+        "tonalRamp": ["#0b2e18", "#134d28", "#15803d", "#22a052", "#47c174", "#86efac", "#dcfce7", "#f0fdf4"]
+      },
+      "live-ink": {
+        "role": "secondary",
+        "displayName": "Live Emerald Ink",
+        "canonical": "#15803d",
+        "tonalRamp": ["#0b2e18", "#134d28", "#15803d", "#22a052", "#47c174", "#86efac", "#dcfce7", "#f0fdf4"]
+      },
+      "live-border": {
+        "role": "secondary",
+        "displayName": "Live Emerald Border",
+        "canonical": "#86efac",
+        "tonalRamp": ["#0b2e18", "#134d28", "#15803d", "#22a052", "#47c174", "#86efac", "#dcfce7", "#f0fdf4"]
+      },
+      "warning-bg": {
+        "role": "secondary",
+        "displayName": "Warning Amber Surface",
+        "canonical": "#fef3c7",
+        "tonalRamp": ["#3b1a04", "#662d08", "#92400e", "#c26213", "#e58c24", "#f6be58", "#fde68a", "#fef9e2"]
+      },
+      "warning-ink": {
+        "role": "secondary",
+        "displayName": "Warning Amber Ink",
+        "canonical": "#92400e",
+        "tonalRamp": ["#3b1a04", "#662d08", "#92400e", "#c26213", "#e58c24", "#f6be58", "#fde68a", "#fef3c7"]
+      },
+      "warning-border": {
+        "role": "secondary",
+        "displayName": "Warning Amber Border",
+        "canonical": "#fde68a",
+        "tonalRamp": ["#3b1a04", "#662d08", "#92400e", "#c26213", "#e58c24", "#f6be58", "#fde68a", "#fef9e2"]
+      },
+      "danger-bg": {
+        "role": "secondary",
+        "displayName": "Danger Crimson Surface",
+        "canonical": "#fee2e2",
+        "tonalRamp": ["#3d0b0b", "#6b1313", "#991b1b", "#c82d2d", "#e55656", "#f58e8e", "#fecaca", "#fef2f2"]
+      },
+      "danger-ink": {
+        "role": "secondary",
+        "displayName": "Danger Crimson Ink",
+        "canonical": "#991b1b",
+        "tonalRamp": ["#3d0b0b", "#6b1313", "#991b1b", "#c82d2d", "#e55656", "#f58e8e", "#fecaca", "#fee2e2"]
+      },
+      "danger-border": {
+        "role": "secondary",
+        "displayName": "Danger Crimson Border",
+        "canonical": "#fecaca",
+        "tonalRamp": ["#3d0b0b", "#6b1313", "#991b1b", "#c82d2d", "#e55656", "#f58e8e", "#fecaca", "#fef2f2"]
+      },
+      "neutral-ink": {
+        "role": "neutral",
+        "displayName": "Neutral Ink",
+        "canonical": "#334155",
+        "tonalRamp": ["#0f172a", "#1e293b", "#334155", "#475569", "#64748b", "#94a3b8", "#cbd5e1", "#f1f5f9"]
+      }
+    },
+    "typographyMeta": {
+      "metric": {
+        "displayName": "Metric",
+        "purpose": "Números principais dos 4 cartões KPI de resumo operacional com dígitos tabulares."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Título principal da página administrativa (h1)."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Cabeçalhos de seções operacionais, diálogos e identidade da sidebar."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Confrontos na tabela, campos de formulário, botões principais e avisos contextuais."
+      },
+      "nav": {
+        "displayName": "Navigation",
+        "purpose": "Itens da barra lateral desktop e links estruturais da edição."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Cabeçalhos de tabela, badges de estado, abas de filtro, rótulos de KPI e ações inline."
+      },
+      "code": {
+        "displayName": "Venue Code",
+        "purpose": "Códigos curtos de quadra e local (GIN-A, Q-01, MESA-1) em monoespaçada."
+      }
+    },
+    "shadows": [
+      {
+        "name": "card-micro-lift",
+        "value": "0 1px 2px rgba(15, 23, 42, 0.04)",
+        "purpose": "Separação sutil de cartões operacionais, KPIs e botão primário sobre o canvas claro."
+      },
+      {
+        "name": "kpi-active-ring",
+        "value": "0 0 0 1px #1e7e34",
+        "purpose": "Reforça a borda ativa do cartão KPI selecionado sem depender de elevação."
+      },
+      {
+        "name": "dialog-elevation",
+        "value": "0 20px 44px rgba(15, 23, 42, 0.16), 0 4px 12px rgba(15, 23, 42, 0.08)",
+        "purpose": "Elevação de sobreposição exclusiva para modais nativos e gaveta móvel (<dialog>)."
+      },
+      {
+        "name": "toast-float",
+        "value": "0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -4px rgba(0, 0, 0, 0.1)",
+        "purpose": "Destaque flutuante para notificações transitórias no canto inferior direito."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out-expo",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Curva desacelerada padrão para hover de linhas, entrada de diálogos/gavetas e pulso ao vivo."
+      },
+      {
+        "name": "duration-micro",
+        "value": "150ms",
+        "purpose": "Transições curtas de cor, borda e sombra em linhas de tabela, botões e cartões KPI."
+      },
+      {
+        "name": "duration-overlay",
+        "value": "180ms",
+        "purpose": "Entrada de diálogo modal (translateY 6px -> 0) e gaveta lateral (translateX -16px -> 0), desativada em prefers-reduced-motion."
+      },
+      {
+        "name": "duration-live-pulse",
+        "value": "2000ms",
+        "purpose": "Ciclo contínuo do indicador circular em partidas ao vivo (opacidade 1 -> 0.45, escala 1 -> 0.85), desativado em prefers-reduced-motion."
+      },
+      {
+        "name": "duration-toast",
+        "value": "3200ms",
+        "purpose": "Tempo de exibição automático das notificações de confirmação na região aria-live."
+      }
+    ],
+    "breakpoints": [
+      { "name": "container-table-stack", "value": "580px" },
+      { "name": "sm", "value": "640px" },
+      { "name": "lg", "value": "1024px" },
+      { "name": "xl", "value": "1280px" },
+      { "name": "container-max", "value": "1360px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Ação primária em verde institucional IFMS para criar súmula, salvar ou publicar boletim.",
+      "html": "<button type=\"button\" class=\"ds-btn-primary\"><svg viewBox=\"0 0 24 24\" class=\"ds-icon\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 5v14M5 12h14\"/></svg><span>Nova Súmula</span></button>",
+      "css": ".ds-btn-primary { display: inline-flex; align-items: center; gap: 8px; padding: 8px 16px; border: 0; border-radius: 8px; background: var(--color-ifms-600, #1e7e34); color: var(--color-surface, #ffffff); font-family: 'Inter', ui-sans-serif, system-ui, sans-serif; font-size: 14px; font-weight: 600; line-height: 20px; box-shadow: 0 1px 2px rgba(15, 23, 42, 0.05); cursor: pointer; transition: background-color 150ms cubic-bezier(0.16, 1, 0.3, 1); } .ds-btn-primary:hover { background: var(--color-ifms-700, #166534); } .ds-btn-primary:active { background: var(--color-ifms-800, #14532d); } .ds-btn-primary:focus-visible { outline: 2px solid var(--color-ifms-600, #1e7e34); outline-offset: 2px; } .ds-btn-primary .ds-icon { width: 16px; height: 16px; flex-shrink: 0; }"
+    },
+    {
+      "name": "Secondary Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Ação secundária neutra com borda nítida para emissão de boletins, limpeza de filtros ou cancelamento.",
+      "html": "<button type=\"button\" class=\"ds-btn-secondary\"><svg viewBox=\"0 0 24 24\" class=\"ds-icon\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z\"/><path d=\"M14 2v6h6M8 13h8M8 17h6\"/></svg><span>Emitir Boletim Nº 05</span></button>",
+      "css": ".ds-btn-secondary { display: inline-flex; align-items: center; gap: 8px; padding: 8px 14px; border: 1px solid var(--color-border-strong, #cbd5e1); border-radius: 8px; background: var(--color-surface, #ffffff); color: var(--color-ink, #0f172a); font-family: 'Inter', ui-sans-serif, system-ui, sans-serif; font-size: 14px; font-weight: 600; line-height: 20px; cursor: pointer; transition: background-color 150ms cubic-bezier(0.16, 1, 0.3, 1), border-color 150ms ease; } .ds-btn-secondary:hover { background: var(--color-canvas, #f8fafc); } .ds-btn-secondary:active { background: var(--color-surface-subtle, #f1f5f9); } .ds-btn-secondary:focus-visible { outline: 2px solid var(--color-ifms-600, #1e7e34); outline-offset: 2px; } .ds-btn-secondary .ds-icon { width: 16px; height: 16px; color: var(--color-ink-secondary, #475569); flex-shrink: 0; }"
+    },
+    {
+      "name": "Interactive KPI Filter Card",
+      "kind": "card",
+      "refersTo": "kpi-card",
+      "description": "Cartão indicador clicável que exibe contagem tabular e filtra a grade operacional quando pressionado.",
+      "html": "<div class=\"ds-kpi-grid\"><button type=\"button\" aria-pressed=\"true\" class=\"ds-kpi-card ds-kpi-card--active\"><div class=\"ds-kpi-label\">Partidas na grade</div><div class=\"ds-kpi-value\">9</div><div class=\"ds-kpi-meta ds-kpi-meta--green\">2 em andamento agora</div></button><button type=\"button\" aria-pressed=\"false\" class=\"ds-kpi-card\"><div class=\"ds-kpi-label\">Súmulas pendentes</div><div class=\"ds-kpi-value\">3</div><div class=\"ds-kpi-meta ds-kpi-meta--warn\">1 aguardando há 18 min</div></button></div>",
+      "css": ".ds-kpi-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; font-family: 'Inter', ui-sans-serif, system-ui, sans-serif; } .ds-kpi-card { text-align: left; padding: 16px; border-radius: 12px; border: 1px solid var(--color-border, #e2e8f0); background: var(--color-surface, #ffffff); box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04); cursor: pointer; transition: border-color 150ms ease, background-color 150ms ease, box-shadow 150ms ease; } .ds-kpi-card:hover { border-color: var(--color-border-strong, #cbd5e1); } .ds-kpi-card:active { background: var(--color-canvas, #f8fafc); } .ds-kpi-card:focus-visible { outline: 2px solid var(--color-ifms-600, #1e7e34); outline-offset: 2px; } .ds-kpi-card--active { border-color: var(--color-ifms-600, #1e7e34); box-shadow: 0 0 0 1px var(--color-ifms-600, #1e7e34); } .ds-kpi-label { font-size: 12px; font-weight: 500; color: var(--color-ink-muted, #64748b); } .ds-kpi-card--active .ds-kpi-label { color: var(--color-ifms-700, #166534); font-weight: 600; } .ds-kpi-value { margin-top: 6px; font-size: 24px; font-weight: 700; line-height: 1.25; letter-spacing: -0.025em; color: var(--color-ink, #0f172a); font-variant-numeric: tabular-nums; } .ds-kpi-meta { margin-top: 4px; font-size: 12px; font-weight: 500; font-variant-numeric: tabular-nums; } .ds-kpi-meta--green { color: var(--color-ifms-700, #166534); } .ds-kpi-meta--warn { color: var(--color-warning-ink, #92400e); }"
+    },
+    {
+      "name": "Officiating Status Badges",
+      "kind": "chip",
+      "refersTo": "badge-live",
+      "description": "Conjunto completo de selos semânticos de partida e homologação com borda de 1px e texto explícito.",
+      "html": "<div class=\"ds-badge-row\"><span class=\"ds-badge ds-badge--live\"><span class=\"ds-live-dot\" aria-hidden=\"true\"></span>Em andamento</span><span class=\"ds-badge ds-badge--wait\">Aguard. súmula</span><span class=\"ds-badge ds-badge--wo\">W.O. / Ocorrência</span><span class=\"ds-badge ds-badge--approved\">Aprovada</span><span class=\"ds-badge ds-badge--scheduled\">Agendada</span><span class=\"ds-badge ds-badge--closed\">Encerrada</span></div>",
+      "css": ".ds-badge-row { display: flex; flex-wrap: wrap; gap: 8px; font-family: 'Inter', ui-sans-serif, system-ui, sans-serif; } .ds-badge { display: inline-flex; align-items: center; gap: 6px; padding: 3px 10px; border-radius: 9999px; border: 1px solid transparent; font-size: 12px; font-weight: 600; line-height: 20px; white-space: nowrap; } .ds-badge--live { background: var(--color-live-bg, #dcfce7); color: var(--color-live-ink, #15803d); border-color: var(--color-live-border, #86efac); } .ds-badge--wait { background: var(--color-warning-bg, #fef3c7); color: var(--color-warning-ink, #92400e); border-color: var(--color-warning-border, #fde68a); } .ds-badge--wo { background: var(--color-danger-bg, #fee2e2); color: var(--color-danger-ink, #991b1b); border-color: var(--color-danger-border, #fecaca); } .ds-badge--approved { background: var(--color-ifms-50, #ecfdf3); color: var(--color-ifms-700, #166534); border-color: var(--color-ifms-200, #bbf7d0); } .ds-badge--scheduled { background: var(--color-surface, #ffffff); color: var(--color-ink-secondary, #475569); border-color: var(--color-border-strong, #cbd5e1); } .ds-badge--closed { background: var(--color-neutral-bg, #f1f5f9); color: var(--color-neutral-ink, #334155); border-color: var(--color-neutral-border, #e2e8f0); } .ds-live-dot { width: 7px; height: 7px; border-radius: 9999px; background: var(--color-ifms-600, #1e7e34); animation: dsLivePulse 2s cubic-bezier(0.16, 1, 0.3, 1) infinite; } @keyframes dsLivePulse { 0%, 100% { opacity: 1; transform: scale(1); } 50% { opacity: 0.45; transform: scale(0.85); } } @media (prefers-reduced-motion: reduce) { .ds-live-dot { animation: none; } }"
+    },
+    {
+      "name": "Inline Search & Campus Filter",
+      "kind": "input",
+      "refersTo": "input-control",
+      "description": "Controles de busca textual e seleção de campus acoplados ao cabeçalho da tabela de partidas.",
+      "html": "<div class=\"ds-filter-bar\"><div class=\"ds-search-wrap\"><svg viewBox=\"0 0 24 24\" class=\"ds-search-icon\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"11\" cy=\"11\" r=\"7\"/><path d=\"m20 20-3.5-3.5\"/></svg><input type=\"search\" class=\"ds-input ds-input--search\" placeholder=\"Buscar campus, modalidade ou quadra (ex.: Futsal, GIN-A)...\" aria-label=\"Buscar partida\"></div><select class=\"ds-input ds-select\" aria-label=\"Filtrar por campus\"><option>Todos os campi</option><option>Campo Grande</option><option>Dourados</option><option>Três Lagoas</option></select></div>",
+      "css": ".ds-filter-bar { display: flex; flex-wrap: wrap; gap: 10px; font-family: 'Inter', ui-sans-serif, system-ui, sans-serif; } .ds-search-wrap { position: relative; flex: 1 1 240px; } .ds-search-icon { position: absolute; left: 12px; top: 50%; transform: translateY(-50%); width: 16px; height: 16px; color: var(--color-ink-muted, #64748b); pointer-events: none; } .ds-input { width: 100%; box-sizing: border-box; padding: 6px 12px; border: 1px solid var(--color-border-strong, #cbd5e1); border-radius: 8px; background: var(--color-surface, #ffffff); color: var(--color-ink, #0f172a); font-family: inherit; font-size: 14px; line-height: 20px; caret-color: var(--color-ifms-600, #1e7e34); transition: border-color 150ms ease; } .ds-input--search { padding-left: 36px; } .ds-input::placeholder { color: var(--color-ink-muted, #64748b); } .ds-input:hover { border-color: var(--color-ink-muted, #64748b); } .ds-input:focus-visible { border-color: var(--color-ifms-600, #1e7e34); outline: 2px solid var(--color-ifms-600, #1e7e34); outline-offset: 2px; } .ds-select { flex: 0 0 192px; cursor: pointer; }"
+    },
+    {
+      "name": "Sidebar Navigation Item",
+      "kind": "nav",
+      "refersTo": "nav-item-active",
+      "description": "Links estruturados da sidebar administrativa com ícone de traço 1.75px, estado ativo IFMS e badge tabular.",
+      "html": "<nav class=\"ds-nav\" aria-label=\"Operação da edição\"><a href=\"#central\" aria-current=\"page\" class=\"ds-nav-item ds-nav-item--active\"><span class=\"ds-nav-left\"><svg viewBox=\"0 0 24 24\" class=\"ds-nav-icon\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"3\" y=\"3\" width=\"7\" height=\"7\" rx=\"1.5\"/><rect x=\"14\" y=\"3\" width=\"7\" height=\"7\" rx=\"1.5\"/><rect x=\"3\" y=\"14\" width=\"7\" height=\"7\" rx=\"1.5\"/><rect x=\"14\" y=\"14\" width=\"7\" height=\"7\" rx=\"1.5\"/></svg><span>Central de Operações</span></span></a><a href=\"#grade-partidas\" class=\"ds-nav-item\"><span class=\"ds-nav-left\"><svg viewBox=\"0 0 24 24\" class=\"ds-nav-icon\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M9 5H7a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2\"/><rect x=\"9\" y=\"3\" width=\"6\" height=\"4\" rx=\"1\"/><path d=\"M9 12h6M9 16h4\"/></svg><span>Partidas e Súmulas</span></span><span class=\"ds-nav-badge\">3</span></a></nav>",
+      "css": ".ds-nav { display: flex; flex-direction: column; gap: 4px; width: 224px; padding: 8px; background: var(--color-surface, #ffffff); border: 1px solid var(--color-border, #e2e8f0); border-radius: 12px; font-family: 'Inter', ui-sans-serif, system-ui, sans-serif; } .ds-nav-item { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 8px 12px; border-radius: 8px; text-decoration: none; font-size: 13.5px; font-weight: 500; line-height: 1.4; color: var(--color-ink-secondary, #475569); transition: background-color 150ms ease, color 150ms ease; } .ds-nav-item:hover { background: var(--color-canvas, #f8fafc); color: var(--color-ink, #0f172a); } .ds-nav-item:active { background: var(--color-surface-subtle, #f1f5f9); } .ds-nav-item:focus-visible { outline: 2px solid var(--color-ifms-600, #1e7e34); outline-offset: 2px; } .ds-nav-item--active { background: var(--color-ifms-50, #ecfdf3); color: var(--color-ifms-700, #166534); font-weight: 600; } .ds-nav-item--active:hover { background: var(--color-ifms-50, #ecfdf3); color: var(--color-ifms-700, #166534); } .ds-nav-left { display: inline-flex; align-items: center; gap: 10px; min-width: 0; } .ds-nav-icon { width: 16px; height: 16px; color: var(--color-ink-muted, #64748b); flex-shrink: 0; } .ds-nav-item--active .ds-nav-icon { color: var(--color-ifms-600, #1e7e34); } .ds-nav-badge { padding: 2px 8px; border-radius: 9999px; background: var(--color-warning-bg, #fef3c7); color: var(--color-warning-ink, #92400e); font-size: 11px; font-weight: 600; font-variant-numeric: tabular-nums; }"
+    },
+    {
+      "name": "Operational Match Row",
+      "kind": "custom",
+      "refersTo": "surface-card",
+      "description": "Linha de partida com horário tabular, confronto, tag monoespaçada de quadra, placar alinhado, badge e ação direta.",
+      "html": "<div class=\"ds-table-card\"><table class=\"ds-table\"><thead><tr><th>Horário</th><th>Confronto e modalidade</th><th>Local</th><th>Placar</th><th>Estado</th><th class=\"ds-right\">Ação</th></tr></thead><tbody><tr><td class=\"ds-time\">14:00</td><td><div class=\"ds-match-title\">Campo Grande × Dourados</div><div class=\"ds-match-sub\">Futsal Masculino · Grupo A · #J14</div></td><td><span class=\"ds-venue\">GIN-A</span></td><td class=\"ds-score\">3 × 2</td><td><span class=\"ds-live-pill\"><span class=\"ds-dot\" aria-hidden=\"true\"></span>Em andamento</span></td><td class=\"ds-right\"><button type=\"button\" class=\"ds-row-action\">Atualizar placar</button></td></tr></tbody></table></div>",
+      "css": ".ds-table-card { border: 1px solid var(--color-border, #e2e8f0); border-radius: 12px; background: var(--color-surface, #ffffff); overflow: hidden; box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04); font-family: 'Inter', ui-sans-serif, system-ui, sans-serif; } .ds-table { width: 100%; border-collapse: separate; border-spacing: 0; font-size: 14px; text-align: left; } .ds-table thead th { padding: 10px 14px; background: var(--color-canvas, #f8fafc); border-bottom: 1px solid var(--color-border, #e2e8f0); font-size: 12px; font-weight: 600; color: var(--color-ink-muted, #64748b); } .ds-table tbody tr { transition: background-color 150ms cubic-bezier(0.16, 1, 0.3, 1); } .ds-table tbody tr:hover { background: var(--color-canvas, #f8fafc); } .ds-table tbody td { padding: 14px; vertical-align: middle; } .ds-time { color: var(--color-ink-secondary, #475569); font-weight: 500; font-variant-numeric: tabular-nums; white-space: nowrap; } .ds-match-title { font-weight: 600; color: var(--color-ink, #0f172a); } .ds-match-sub { margin-top: 2px; font-size: 12px; color: var(--color-ink-muted, #64748b); } .ds-venue { display: inline-flex; padding: 2px 8px; border-radius: 6px; border: 1px solid var(--color-border, #e2e8f0); background: var(--color-surface-subtle, #f1f5f9); color: var(--color-ink-secondary, #475569); font-family: ui-monospace, 'SFMono-Regular', Menlo, monospace; font-size: 12px; font-weight: 600; } .ds-score { font-weight: 600; color: var(--color-ink, #0f172a); font-variant-numeric: tabular-nums; white-space: nowrap; } .ds-live-pill { display: inline-flex; align-items: center; gap: 6px; padding: 3px 10px; border-radius: 9999px; border: 1px solid var(--color-live-border, #86efac); background: var(--color-live-bg, #dcfce7); color: var(--color-live-ink, #15803d); font-size: 12px; font-weight: 600; white-space: nowrap; } .ds-dot { width: 7px; height: 7px; border-radius: 9999px; background: var(--color-ifms-600, #1e7e34); } .ds-right { text-align: right; } .ds-row-action { border: 0; background: transparent; padding: 4px 2px; font-family: inherit; font-size: 12px; font-weight: 600; color: var(--color-ifms-600, #1e7e34); cursor: pointer; text-underline-offset: 3px; } .ds-row-action:hover { color: var(--color-ifms-700, #166534); text-decoration: underline; } .ds-row-action:active { color: var(--color-ifms-800, #14532d); } .ds-row-action:focus-visible { outline: 2px solid var(--color-ifms-600, #1e7e34); outline-offset: 2px; border-radius: 4px; }"
+    },
+    {
+      "name": "Native Officiating Dialog",
+      "kind": "custom",
+      "refersTo": "dialog-modal",
+      "description": "Estrutura visual do diálogo nativo de súmula e boletim dividido em cabeçalho, corpo tabular e rodapé sobre canvas.",
+      "html": "<div class=\"ds-dialog\" role=\"dialog\" aria-labelledby=\"ds-dlg-title\"><div class=\"ds-dialog-head\"><div><h3 id=\"ds-dlg-title\" class=\"ds-dialog-title\">Súmula #J11 · Três Lagoas × Aquidauana</h3><p class=\"ds-dialog-sub\">Voleibol Feminino · Quartas de final · Mesário: Carlos Eduardo</p></div><button type=\"button\" class=\"ds-dialog-close\" aria-label=\"Fechar janela\"><svg viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M18 6 6 18M6 6l12 12\"/></svg></button></div><div class=\"ds-dialog-body\"><div class=\"ds-score-pair\"><div><label class=\"ds-field-label\" for=\"ds-sa\">Placar Três Lagoas</label><input id=\"ds-sa\" type=\"number\" value=\"2\" class=\"ds-field-input\"></div><div><label class=\"ds-field-label\" for=\"ds-sb\">Placar Aquidauana</label><input id=\"ds-sb\" type=\"number\" value=\"1\" class=\"ds-field-input\"></div></div></div><div class=\"ds-dialog-foot\"><button type=\"button\" class=\"ds-dlg-cancel\">Cancelar</button><button type=\"button\" class=\"ds-dlg-save\">Salvar súmula</button></div></div>",
+      "css": ".ds-dialog { max-width: 520px; border: 1px solid var(--color-border, #e2e8f0); border-radius: 12px; background: var(--color-surface, #ffffff); color: var(--color-ink, #0f172a); box-shadow: 0 20px 44px rgba(15, 23, 42, 0.16), 0 4px 12px rgba(15, 23, 42, 0.08); overflow: hidden; font-family: 'Inter', ui-sans-serif, system-ui, sans-serif; } .ds-dialog-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; padding: 16px 20px; border-bottom: 1px solid var(--color-border, #e2e8f0); } .ds-dialog-title { margin: 0; font-size: 16px; font-weight: 700; color: var(--color-ink, #0f172a); } .ds-dialog-sub { margin: 2px 0 0; font-size: 12px; color: var(--color-ink-muted, #64748b); } .ds-dialog-close { display: inline-flex; align-items: center; justify-content: center; width: 32px; height: 32px; border: 0; border-radius: 8px; background: transparent; color: var(--color-ink-secondary, #475569); cursor: pointer; } .ds-dialog-close:hover { background: var(--color-canvas, #f8fafc); color: var(--color-ink, #0f172a); } .ds-dialog-close:focus-visible { outline: 2px solid var(--color-ifms-600, #1e7e34); outline-offset: 2px; } .ds-dialog-body { padding: 20px; } .ds-score-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; } .ds-field-label { display: block; margin-bottom: 4px; font-size: 12px; font-weight: 600; color: var(--color-ink-secondary, #475569); } .ds-field-input { width: 100%; box-sizing: border-box; padding: 8px 12px; border: 1px solid var(--color-border-strong, #cbd5e1); border-radius: 8px; font-family: inherit; font-size: 14px; font-weight: 600; font-variant-numeric: tabular-nums; color: var(--color-ink, #0f172a); } .ds-field-input:focus-visible { border-color: var(--color-ifms-600, #1e7e34); outline: 2px solid var(--color-ifms-600, #1e7e34); outline-offset: 2px; } .ds-dialog-foot { display: flex; justify-content: flex-end; gap: 10px; padding: 14px 20px; background: var(--color-canvas, #f8fafc); border-top: 1px solid var(--color-border, #e2e8f0); } .ds-dlg-cancel { padding: 8px 14px; border-radius: 8px; border: 1px solid var(--color-border-strong, #cbd5e1); background: var(--color-surface, #ffffff); color: var(--color-ink-secondary, #475569); font-family: inherit; font-size: 14px; font-weight: 600; cursor: pointer; } .ds-dlg-cancel:hover { background: var(--color-surface-subtle, #f1f5f9); } .ds-dlg-cancel:active { background: var(--color-border, #e2e8f0); } .ds-dlg-cancel:focus-visible { outline: 2px solid var(--color-ifms-600, #1e7e34); outline-offset: 2px; } .ds-dlg-save { padding: 8px 16px; border-radius: 8px; border: 0; background: var(--color-ifms-600, #1e7e34); color: var(--color-surface, #ffffff); font-family: inherit; font-size: 14px; font-weight: 600; cursor: pointer; } .ds-dlg-save:hover { background: var(--color-ifms-700, #166534); } .ds-dlg-save:active { background: var(--color-ifms-800, #14532d); } .ds-dlg-save:focus-visible { outline: 2px solid var(--color-ifms-600, #1e7e34); outline-offset: 2px; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "A Mesa de Arbitragem Digital",
+    "overview": "O sistema visual do JIFMS Admin trata a gestão dos Jogos do Instituto Federal de Mato Grosso do Sul como uma mesa de arbitragem de alta precisão: clara, escaneável sob luz intensa de ginásio e orientada a decisões imediatas. A interface segue o padrão consolidado de painéis administrativos de operação densa, combinando superfícies brancas estruturadas sobre um fundo neutro frio (`#f8fafc`), linhas divisórias de 1px, tipografia geométrica neutra (`Inter`) com dígitos tabulares e o verde institucional do IFMS (`#1e7e34`) reservado estritamente para ação primária, navegação ativa e foco de teclado.\n\nToda a arquitetura visual recusa ornamentos esportivos chamativos, temas escuros de estádio e gráficos decorativos sem função operacional. Em vez disso, cada elemento na primeira dobra responde a uma tarefa real de comissão, secretaria ou mesário: filtrar partidas por estado em um clique, conferir placares alinhados por coluna, abrir súmulas em diálogos nativos `<dialog>` sem perder o contexto da tabela e homologar inscrições diretamente na fila.",
+    "keyCharacteristics": [
+      "Superfície clara de alto contraste (`color-scheme: light`) otimizada para notebooks e tablets em ginásios iluminados.",
+      "Verde institucional do IFMS usado com parcimônia como sinal único de ação principal, item ativo e foco acessível.",
+      "Paleta semântica rigorosa que separa visualmente partidas em quadra, súmulas pendentes, W.O./ocorrências, agendadas e encerradas.",
+      "Dados numéricos (placares, horários, contadores e quadro de medalhas) sempre renderizados com `tabular-nums`, e códigos de quadra em monoespaçada.",
+      "Interações sobrepostas implementadas com `<dialog>` nativo (`closedby=\"any\"`), respeitando `prefers-reduced-motion` e acessibilidade de teclado."
+    ],
+    "rules": [
+      {
+        "name": "The Institutional Green Budget Rule",
+        "body": "O verde IFMS (`#1e7e34` / `#166534`) só pode aparecer em ações primárias, navegação ativa, filtros selecionados, indicadores de foco e partidas ao vivo; nunca como fundo de cabeçalho de página, barra lateral inteira ou cartões decorativos. Teste de auditoria: em qualquer captura da tela, menos de 10% da área visível deve conter preenchimento verde.",
+        "section": "colors"
+      },
+      {
+        "name": "The Semantic State Separation Rule",
+        "body": "Todo estado esportivo ou documental deve carregar texto explícito mais combinação fixa de fundo claro, borda de 1px e tinta escura (`live`, `wait`, `wo`, `approved`, `closed`, `scheduled`), proibindo uso apenas de cor ou reutilização do vermelho de erro para ações neutras. Teste de auditoria: cada selo mantém contraste superior a 4.5:1 entre texto e fundo e permanece inequívoco em escala de cinza.",
+        "section": "colors"
+      },
+      {
+        "name": "The Tabular Scoreboard Rule",
+        "body": "Todo horário, placar (`3 × 2`, `— × —`), contador de KPI, badge numérico de pendência, posição (`01–05`) e coluna de medalhas/pontos deve declarar `font-variant-numeric: tabular-nums` (`.tabular-nums`). Teste de auditoria: ao atualizar um placar de 1 dígito para 2 dígitos ou alterar contadores, nenhuma coluna adjacente desloca horizontalmente.",
+        "section": "typography"
+      },
+      {
+        "name": "The Hairline Before Shadow Rule",
+        "body": "Contêineres estáticos, painéis laterais e cabeçalhos de tabela devem estabelecer fronteira com borda de `1px` (`#e2e8f0` ou `#f1f5f9`), nunca com sombras espessas ou deslocamentos rígidos; elevação forte só entra quando o elemento interrompe o fluxo em camada superior (`<dialog>` ou toast). Teste de auditoria: remover todas as sombras de cartões não pode comprometer a leitura das bordas nem a separação das seções.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do manter a paleta clara de alto contraste (`#f8fafc` canvas, `#ffffff` superfície, `#0f172a` texto) para legibilidade imediata em ginásios e quadras iluminadas.",
+      "Do aplicar `tabular-nums` (`.tabular-nums`) em todo horário, placar, contador de KPI, posição e pontuação de medalhas, e fonte monoespaçada nos códigos de local (`GIN-A`, `Q-01`).",
+      "Do reservar o verde IFMS (`#1e7e34` / `#166534`) para a ação primária da tela, estado ativo de navegação/filtro, foco de teclado e partidas ao vivo.",
+      "Do usar `<dialog>` nativo com `closedby=\"any\"`, foco previsível (`autofocus`), `overscroll-behavior: contain` e suporte a `prefers-reduced-motion: reduce` em qualquer modal ou drawer.",
+      "Do incluir estado vazio acionável (com botão `Limpar filtros` / `Mostrar todas`) em toda tabela ou fila filtrável, e rótulo explícito `Dados de demonstração` enquanto dados sintéticos estiverem em exibição.",
+      "Do escrever microcopy institucional direta em português do Brasil (`pt-BR`) com verbos de ação claros (`Atualizar placar`, `Homologar`, `Ver ata`, `Aprovar`)."
+    ],
+    "donts": [
+      "Don't adicionar gráficos decorativos, fundos escuros de tema esportivo, gradientes neon ou sombras espessas em cartões operacionais.",
+      "Don't usar apenas cor para diferenciar estados de partida ou inscrição — todo estado precisa de rótulo textual e borda semântica de 1px.",
+      "Don't aplicar o verde institucional (`#1e7e34`) como fundo integral de barras laterais, cabeçalhos de página ou blocos grandes de conteúdo.",
+      "Don't usar ícones de emoji/glifo ou fontes decorativas no lugar dos SVGs de traço uniforme (`1.75px` / `2px`) e da família `Inter` servida localmente.",
+      "Don't ocultar ações operacionais recorrentes atrás de múltiplos submenus quando uma ação direta na linha ou cartão (`Aprovar`, `Homologar`, `Atualizar placar`) resolve o fluxo em um clique.",
+      "Don't fabricar logotipos oficiais do IFMS/JIFMS, resultados históricos reais ou fotos inexistentes; mantenha o monograma provisório `IF` até os arquivos oficiais chegarem ao repositório."
+    ]
+  }
+}

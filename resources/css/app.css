@@ -3,7 +3,349 @@
 @source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
 @source '../../storage/framework/views/*.php';
 
+@font-face {
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 100 900;
+    font-display: swap;
+    src: url('/fonts/inter-latin-ext.woff2') format('woff2');
+    unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 100 900;
+    font-display: swap;
+    src: url('/fonts/inter-latin.woff2') format('woff2');
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
 @theme {
-    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
-        'Segoe UI Symbol', 'Noto Color Emoji';
+    --font-sans: 'Inter', ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    --font-mono: ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace;
+
+    /* Institutional IFMS Brand */
+    --color-ifms-50: #ecfdf3;
+    --color-ifms-100: #dcfce7;
+    --color-ifms-200: #bbf7d0;
+    --color-ifms-600: #1e7e34;
+    --color-ifms-700: #166534;
+    --color-ifms-800: #14532d;
+
+    /* Neutral Surfaces & Ink */
+    --color-canvas: #f8fafc;
+    --color-surface: #ffffff;
+    --color-surface-subtle: #f1f5f9;
+    --color-border: #e2e8f0;
+    --color-border-strong: #cbd5e1;
+    --color-ink: #0f172a;
+    --color-ink-secondary: #475569;
+    --color-ink-muted: #64748b;
+
+    /* Semantic Officiating States */
+    --color-live-bg: #dcfce7;
+    --color-live-ink: #15803d;
+    --color-live-border: #86efac;
+
+    --color-warning-bg: #fef3c7;
+    --color-warning-ink: #92400e;
+    --color-warning-border: #fde68a;
+
+    --color-danger-bg: #fee2e2;
+    --color-danger-ink: #991b1b;
+    --color-danger-border: #fecaca;
+    --color-ifms-red: #cd191e;
+
+    --color-neutral-bg: #f1f5f9;
+    --color-neutral-ink: #334155;
+    --color-neutral-border: #e2e8f0;
+
+    /* Radii & Shadows */
+    --radius-control: 0.5rem;
+    --radius-card: 0.75rem;
+    --shadow-card: 0 1px 2px rgba(15, 23, 42, 0.04);
+    --shadow-dialog: 0 20px 44px rgba(15, 23, 42, 0.16), 0 4px 12px rgba(15, 23, 42, 0.08);
+}
+
+:root {
+    color-scheme: light;
+    accent-color: var(--color-ifms-600);
+    scrollbar-color: #94a3b8 #f1f5f9;
+}
+
+html {
+    font-family: var(--font-sans);
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-underline-offset: 3px;
+}
+
+::selection {
+    background-color: var(--color-ifms-100);
+    color: var(--color-ink);
+}
+
+input,
+textarea,
+select {
+    caret-color: var(--color-ifms-600);
+}
+
+:where(a, button, input, select, textarea, summary, [tabindex]):focus-visible {
+    outline: 2px solid var(--color-ifms-600);
+    outline-offset: 2px;
+}
+
+.tabular-nums {
+    font-variant-numeric: tabular-nums;
+}
+
+/* Status badges */
+.jifms-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.375rem;
+    padding: 0.1875rem 0.625rem;
+    border-radius: 9999px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    line-height: 1.25rem;
+    border: 1px solid transparent;
+    white-space: nowrap;
+}
+
+.jifms-badge-live {
+    background-color: var(--color-live-bg);
+    color: var(--color-live-ink);
+    border-color: var(--color-live-border);
+}
+
+.jifms-badge-wait {
+    background-color: var(--color-warning-bg);
+    color: var(--color-warning-ink);
+    border-color: var(--color-warning-border);
+}
+
+.jifms-badge-wo {
+    background-color: var(--color-danger-bg);
+    color: var(--color-danger-ink);
+    border-color: var(--color-danger-border);
+}
+
+.jifms-badge-neutral {
+    background-color: var(--color-neutral-bg);
+    color: var(--color-neutral-ink);
+    border-color: var(--color-neutral-border);
+}
+
+.jifms-badge-scheduled {
+    background-color: var(--color-surface);
+    color: var(--color-ink-secondary);
+    border-color: var(--color-border-strong);
+}
+
+.jifms-badge-approved {
+    background-color: var(--color-ifms-50);
+    color: var(--color-ifms-700);
+    border-color: var(--color-ifms-200);
+}
+
+@keyframes livePulse {
+    0%, 100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+    50% {
+        opacity: 0.45;
+        transform: scale(0.85);
+    }
+}
+
+.jifms-live-dot {
+    width: 0.4375rem;
+    height: 0.4375rem;
+    border-radius: 9999px;
+    background-color: var(--color-ifms-600);
+    animation: livePulse 2s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .jifms-live-dot {
+        animation: none;
+    }
+}
+
+/* Responsive Data Table with container queries */
+.jifms-table-wrapper {
+    overflow-x: auto;
+    max-inline-size: 100%;
+    container-type: inline-size;
+}
+
+.jifms-table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+}
+
+.jifms-table thead th {
+    position: sticky;
+    inset-block-start: 0;
+    z-index: 1;
+    background-color: var(--color-canvas);
+    border-bottom: 1px solid var(--color-border);
+}
+
+.jifms-table tbody tr {
+    transition: background-color 150ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.jifms-table tbody tr:hover {
+    background-color: #f8fafc;
+}
+
+.jifms-table tbody td {
+    border-bottom: 1px solid #f1f5f9;
+}
+
+.jifms-table tbody tr:last-child td {
+    border-bottom: 0;
+}
+
+@container (width < 580px) {
+    .jifms-responsive-table,
+    .jifms-responsive-table tbody,
+    .jifms-responsive-table tr,
+    .jifms-responsive-table td {
+        display: block;
+    }
+
+    .jifms-responsive-table thead {
+        display: none;
+    }
+
+    .jifms-responsive-table tbody tr {
+        padding: 0.875rem 1rem;
+        border-bottom: 1px solid var(--color-border);
+    }
+
+    .jifms-responsive-table tbody td {
+        border-bottom: 0;
+        padding: 0.25rem 0;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 0.75rem;
+    }
+
+    .jifms-responsive-table tbody td[data-label]::before {
+        content: attr(data-label);
+        font-size: 0.75rem;
+        font-weight: 600;
+        color: var(--color-ink-muted);
+        flex-shrink: 0;
+    }
+
+    .jifms-responsive-table tbody td.jifms-cell-primary {
+        display: block;
+        padding-bottom: 0.5rem;
+    }
+
+    .jifms-responsive-table tbody td.jifms-cell-primary::before {
+        display: none;
+    }
+}
+
+/* Native Modal Dialogs & Mobile Drawer */
+dialog.jifms-dialog {
+    margin: auto;
+    padding: 0;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-card);
+    background-color: var(--color-surface);
+    color: var(--color-ink);
+    box-shadow: var(--shadow-dialog);
+    width: min(34rem, calc(100vw - 2rem));
+    max-height: calc(100dvh - 2rem);
+    overflow: auto;
+}
+
+dialog.jifms-drawer {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    border-right: 1px solid var(--color-border);
+    background-color: var(--color-surface);
+    color: var(--color-ink);
+    box-shadow: var(--shadow-dialog);
+    width: min(18rem, 85vw);
+    height: 100dvh;
+    max-height: 100dvh;
+    overflow: auto;
+}
+
+dialog:modal {
+    overscroll-behavior: contain;
+}
+
+dialog::backdrop {
+    background-color: rgba(15, 23, 42, 0.42);
+    overflow: hidden;
+    overscroll-behavior: contain;
+}
+
+dialog.jifms-dialog[open] {
+    animation: dialogEnter 180ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+dialog.jifms-drawer[open] {
+    animation: drawerEnter 180ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@keyframes dialogEnter {
+    from {
+        opacity: 0;
+        transform: translateY(6px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes drawerEnter {
+    from {
+        opacity: 0;
+        transform: translateX(-16px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    dialog.jifms-dialog[open],
+    dialog.jifms-drawer[open] {
+        animation: none;
+    }
+}
+
+/* Subtle interactive filter card state */
+.jifms-stat-btn {
+    transition: border-color 150ms ease, background-color 150ms ease, box-shadow 150ms ease;
+}
+
+.jifms-stat-btn[aria-pressed='true'] {
+    border-color: var(--color-ifms-600);
+    background-color: var(--color-surface);
+    box-shadow: 0 0 0 1px var(--color-ifms-600);
+}
+
+.jifms-stat-btn[aria-pressed='true'] .jifms-stat-label {
+    color: var(--color-ifms-700);
+    font-weight: 600;
 }
