@@ -2,14 +2,17 @@
 
 namespace App\Models;
 
+use App\Policies\CompetidorPolicy;
 use Database\Factories\CompetidorFactory;
 use Illuminate\Database\Eloquent\Attributes\Fillable;
 use Illuminate\Database\Eloquent\Attributes\Table;
+use Illuminate\Database\Eloquent\Attributes\UsePolicy;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
 use Illuminate\Database\Eloquent\Relations\HasMany;
 
+#[UsePolicy(CompetidorPolicy::class)]
 #[Table('competidores')]
 #[Fillable([
     'delegacao_categoria_id',

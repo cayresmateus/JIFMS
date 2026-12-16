@@ -3,14 +3,17 @@
 namespace App\Models;
 
 use App\Enums\TipoFase;
+use App\Policies\FaseCompeticaoPolicy;
 use Database\Factories\FaseCompeticaoFactory;
 use Illuminate\Database\Eloquent\Attributes\Fillable;
 use Illuminate\Database\Eloquent\Attributes\Table;
+use Illuminate\Database\Eloquent\Attributes\UsePolicy;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
 use Illuminate\Database\Eloquent\Relations\HasMany;
 
+#[UsePolicy(FaseCompeticaoPolicy::class)]
 #[Table('fases_competicao')]
 #[Fillable(['evento_categoria_id', 'nome', 'tipo', 'ordem'])]
 class FaseCompeticao extends Model

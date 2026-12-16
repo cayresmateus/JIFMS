@@ -4,13 +4,16 @@ namespace App\Models;
 
 use App\Enums\PapelComissao;
 use App\Enums\TipoComissao;
+use App\Policies\ComissaoOrganizadoraPolicy;
 use Database\Factories\ComissaoOrganizadoraFactory;
 use Illuminate\Database\Eloquent\Attributes\Fillable;
 use Illuminate\Database\Eloquent\Attributes\Table;
+use Illuminate\Database\Eloquent\Attributes\UsePolicy;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
 
+#[UsePolicy(ComissaoOrganizadoraPolicy::class)]
 #[Table('comissao_organizadora')]
 #[Fillable(['evento_id', 'pessoa_id', 'comissao', 'papel', 'numero_portaria'])]
 class ComissaoOrganizadora extends Model

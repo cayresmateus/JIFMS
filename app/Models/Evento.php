@@ -3,14 +3,17 @@
 namespace App\Models;
 
 use App\Enums\EtapaEvento;
+use App\Policies\EventoPolicy;
 use Database\Factories\EventoFactory;
 use Illuminate\Database\Eloquent\Attributes\Fillable;
 use Illuminate\Database\Eloquent\Attributes\Table;
+use Illuminate\Database\Eloquent\Attributes\UsePolicy;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
 use Illuminate\Database\Eloquent\Relations\HasMany;
 
+#[UsePolicy(EventoPolicy::class)]
 #[Table('eventos')]
 #[Fillable([
     'nome',

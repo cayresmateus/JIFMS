@@ -3,14 +3,17 @@
 namespace App\Models;
 
 use App\Enums\StatusInscricao;
+use App\Policies\DelegacaoCategoriaPolicy;
 use Database\Factories\DelegacaoCategoriaFactory;
 use Illuminate\Database\Eloquent\Attributes\Fillable;
 use Illuminate\Database\Eloquent\Attributes\Table;
+use Illuminate\Database\Eloquent\Attributes\UsePolicy;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
 use Illuminate\Database\Eloquent\Relations\HasMany;
 
+#[UsePolicy(DelegacaoCategoriaPolicy::class)]
 #[Table('delegacoes_categorias')]
 #[Fillable(['evento_id', 'delegacao_id', 'evento_categoria_id', 'status', 'inscrita_em'])]
 class DelegacaoCategoria extends Model

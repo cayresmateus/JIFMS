@@ -4,13 +4,16 @@ namespace App\Models;
 
 use App\Enums\StatusDocumento;
 use App\Enums\TipoDocumento;
+use App\Policies\DocumentoPolicy;
 use Database\Factories\DocumentoFactory;
 use Illuminate\Database\Eloquent\Attributes\Fillable;
 use Illuminate\Database\Eloquent\Attributes\Table;
+use Illuminate\Database\Eloquent\Attributes\UsePolicy;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
 
+#[UsePolicy(DocumentoPolicy::class)]
 #[Table('documentos')]
 #[Fillable([
     'tipo',
