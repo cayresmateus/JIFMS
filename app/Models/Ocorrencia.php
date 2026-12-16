@@ -3,13 +3,16 @@
 namespace App\Models;
 
 use App\Enums\TipoOcorrencia;
+use App\Policies\OcorrenciaPolicy;
 use Database\Factories\OcorrenciaFactory;
 use Illuminate\Database\Eloquent\Attributes\Fillable;
 use Illuminate\Database\Eloquent\Attributes\Table;
+use Illuminate\Database\Eloquent\Attributes\UsePolicy;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
 
+#[UsePolicy(OcorrenciaPolicy::class)]
 #[Table('ocorrencias')]
 #[Fillable([
     'evento_id',

@@ -3,14 +3,17 @@
 namespace App\Models;
 
 use App\Enums\StatusConfronto;
+use App\Policies\ConfrontoPolicy;
 use Database\Factories\ConfrontoFactory;
 use Illuminate\Database\Eloquent\Attributes\Fillable;
 use Illuminate\Database\Eloquent\Attributes\Table;
+use Illuminate\Database\Eloquent\Attributes\UsePolicy;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
 use Illuminate\Database\Eloquent\Relations\HasMany;
 
+#[UsePolicy(ConfrontoPolicy::class)]
 #[Table('confrontos')]
 #[Fillable([
     'fase_id',

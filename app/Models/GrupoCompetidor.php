@@ -2,13 +2,16 @@
 
 namespace App\Models;
 
+use App\Policies\GrupoCompetidorPolicy;
 use Database\Factories\GrupoCompetidorFactory;
 use Illuminate\Database\Eloquent\Attributes\Fillable;
 use Illuminate\Database\Eloquent\Attributes\Table;
+use Illuminate\Database\Eloquent\Attributes\UsePolicy;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
 
+#[UsePolicy(GrupoCompetidorPolicy::class)]
 #[Table('grupos_competidores')]
 #[Fillable(['grupo_id', 'evento_categoria_id', 'competidor_id', 'pontos', 'indice_tecnico', 'classificacao'])]
 class GrupoCompetidor extends Model

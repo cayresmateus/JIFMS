@@ -3,14 +3,17 @@
 namespace App\Models;
 
 use App\Enums\GeneroNaipe;
+use App\Policies\EventoCategoriaPolicy;
 use Database\Factories\EventoCategoriaFactory;
 use Illuminate\Database\Eloquent\Attributes\Fillable;
 use Illuminate\Database\Eloquent\Attributes\Table;
+use Illuminate\Database\Eloquent\Attributes\UsePolicy;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
 use Illuminate\Database\Eloquent\Relations\HasMany;
 
+#[UsePolicy(EventoCategoriaPolicy::class)]
 #[Table('eventos_categorias')]
 #[Fillable([
     'evento_id',

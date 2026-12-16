@@ -3,13 +3,16 @@
 namespace App\Models;
 
 use App\Enums\FuncaoCompetidor;
+use App\Policies\PessoaCompetidorPolicy;
 use Database\Factories\PessoaCompetidorFactory;
 use Illuminate\Database\Eloquent\Attributes\Fillable;
 use Illuminate\Database\Eloquent\Attributes\Table;
+use Illuminate\Database\Eloquent\Attributes\UsePolicy;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
 
+#[UsePolicy(PessoaCompetidorPolicy::class)]
 #[Table('pessoas_competidores')]
 #[Fillable([
     'competidor_id',

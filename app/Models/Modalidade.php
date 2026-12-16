@@ -2,13 +2,16 @@
 
 namespace App\Models;
 
+use App\Policies\ModalidadePolicy;
 use Database\Factories\ModalidadeFactory;
 use Illuminate\Database\Eloquent\Attributes\Fillable;
 use Illuminate\Database\Eloquent\Attributes\Table;
+use Illuminate\Database\Eloquent\Attributes\UsePolicy;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\HasMany;
 
+#[UsePolicy(ModalidadePolicy::class)]
 #[Table('modalidades')]
 #[Fillable(['nome', 'is_individual'])]
 class Modalidade extends Model
